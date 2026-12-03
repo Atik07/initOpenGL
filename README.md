@@ -4,7 +4,7 @@ A small C++ rendering sandbox built on modern (core-profile) OpenGL, written to 
 
 The app opens a window, draws a textured quad (a duck) through a custom shader, and lets you move it around in real time with an ImGui slider while showing frame time and FPS.
 
-<img width="768" height="556" alt="image" src="https://github.com/user-attachments/assets/70c0b87b-30b2-44a7-810a-df59f6bfe3d6" />
+<img width="761" height="549" alt="image" src="https://github.com/user-attachments/assets/4699344a-0066-4380-86a6-0f15cf499ba4" />
 
 ## Features
 
