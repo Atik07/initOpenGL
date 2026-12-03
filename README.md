@@ -4,6 +4,8 @@ A small C++ rendering sandbox built on modern (core-profile) OpenGL, written to 
 
 The app opens a window, draws a textured quad (a duck) through a custom shader, and lets you move it around in real time with an ImGui slider while showing frame time and FPS.
 
+<img width="768" height="556" alt="image" src="https://github.com/user-attachments/assets/70c0b87b-30b2-44a7-810a-df59f6bfe3d6" />
+
 ## Features
 
 - **OpenGL 3.3 core profile** context created with GLFW, with function loading through GLEW
